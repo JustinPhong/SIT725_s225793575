@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="CMakeProjectFlavorService">
+    <option name="flavorId" value="CMakePlainProjectFlavor" />
+  </component>
+  <component name="CMakeSettings">
+    <configurations />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="6d0beced-0bc0-427d-a440-4745440fb036" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/Prac 2/index" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="11" />
+    <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="HTML File" />
+        <option value="JavaScript File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="284cca1f26960f579d49b670063ac42e51546e34" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/Prac 2/package-lock.json" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/package-lock.json" root0="SKIP_HIGHLIGHTING" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.000000871557908" />
+      <entry key="MS500" value="1.085302366625612" />
+      <entry key="S2" value="3.734709987402148" />
+      <entry key="S5" value="8.930253902215687" />
+      <entry key="S10" value="14.94214760629376" />
+      <entry key="S30" value="27.163425517356277" />
+      <entry key="S60" value="40.14358653443432" />
+      <entry key="M2" value="58.87809408302922" />
+      <entry key="M5" value="82.96026828080883" />
+      <entry key="M10" value="97.0819170553411" />
+      <entry key="M15" value="103.45744812213584" />
+      <entry key="M30" value="111.2281785613947" />
+      <entry key="H1" value="115.81520297611921" />
+      <entry key="H2" value="118.32558251921323" />
+      <entry key="H4" value="119.64128590170309" />
+      <entry key="D1" value="120.77047138432539" />
+      <entry key="W1" value="120.96713366322363" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="2.167175757306593E-86" />
+      <entry key="MS500" value="7.365103034047369E-18" />
+      <entry key="S2" value="5.209483979382222E-5" />
+      <entry key="S5" value="0.019354309804829665" />
+      <entry key="S10" value="0.140742692619075" />
+      <entry key="S30" value="0.6378709268831526" />
+      <entry key="S60" value="1.1258308903739112" />
+      <entry key="M2" value="1.7914029171346204" />
+      <entry key="M5" value="2.9584765108392452" />
+      <entry key="M10" value="4.205464222152156" />
+      <entry key="M15" value="5.0036500633676235" />
+      <entry key="M30" value="6.190704886793907" />
+      <entry key="H1" value="6.998155291654619" />
+      <entry key="H2" value="7.47180550177468" />
+      <entry key="H4" value="7.728672449643055" />
+      <entry key="D1" value="7.953737465928158" />
+      <entry key="W1" value="7.99336506793656" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.002404579750002663" />
+      <entry key="MS500" value="0.3351040631166875" />
+      <entry key="S2" value="3.2907790293330224" />
+      <entry key="S5" value="8.700299280308693" />
+      <entry key="S10" value="14.923393139790978" />
+      <entry key="S30" value="27.65311626651602" />
+      <entry key="S60" value="41.101766303927455" />
+      <entry key="M2" value="60.52828964972376" />
+      <entry key="M5" value="85.83523764443451" />
+      <entry key="M10" value="101.23565789832311" />
+      <entry key="M15" value="108.4229463418135" />
+      <entry key="M30" value="117.39726924757694" />
+      <entry key="H1" value="122.80172776515884" />
+      <entry key="H2" value="125.79133653879047" />
+      <entry key="H4" value="127.36686923223174" />
+      <entry key="D1" value="128.7236848006907" />
+      <entry key="W1" value="128.9604236363899" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3LjB92lQc2ruRRqJGvl2NQVZDnr" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
+    "JavaScript Debug.index.html.executor": "Run",
+    "Node.js.scripts.js.executor": "dotMemory",
+    "Node.js.server.js.executor": "Run",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "cidr.known.project.marker": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "git.auto.fetch.suggestion.counter": "3",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm"
+  }
+}]]></component>
+  <component name="RunManager" selected="Node.js.server.js">
+    <configuration name="Unnamed" type="JavascriptDebugType" nameIsGenerated="true" engineId="98ca6316-2f89-46d9-a9e5-fa9e2b0625b3">
+      <method v="2" />
+    </configuration>
+    <configuration name="index.html" type="JavascriptDebugType" temporary="true" nameIsGenerated="true" uri="http://localhost:63342/SIT725_s225793575/1.1P/index.html" useBuiltInWebServerPort="true">
+      <method v="2" />
+    </configuration>
+    <configuration name="scripts.js" type="NodeJSConfigurationType" temporary="true" nameIsGenerated="true" path-to-js-file="$PROJECT_DIR$/1.1P/js/scripts.js" working-dir="$PROJECT_DIR$/1.1P/js">
+      <method v="2" />
+    </configuration>
+    <configuration name="server.js" type="NodeJSConfigurationType" temporary="true" nameIsGenerated="true" path-to-js-file="$PROJECT_DIR$/Prac 2/server.js" working-dir="$PROJECT_DIR$/Prac 2">
+      <method v="2" />
+    </configuration>
+    <list>
+      <item itemvalue="JavaScript Debug.Unnamed" />
+      <item itemvalue="JavaScript Debug.index.html" />
+      <item itemvalue="Node.js.server.js" />
+      <item itemvalue="Node.js.scripts.js" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Node.js.server.js" />
+        <item itemvalue="JavaScript Debug.index.html" />
+        <item itemvalue="Node.js.scripts.js" />
+        <item itemvalue="JavaScript Debug.index.html" />
+        <item itemvalue="Node.js.scripts.js" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="6d0beced-0bc0-427d-a440-4745440fb036" name="Changes" comment="" />
+      <created>1793957441290</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1793957441290</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="UnityCheckinConfiguration" checkUnsavedScenes="true" />
+  <component name="UnityProjectConfiguration" hasMinimizedUI="false" />
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="CUSTOM_BOOLEAN_PROPERTIES">
+                <map>
+                  <entry key="Show.Git.Branches" value="true" />
+                </map>
+              </option>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="origin/main" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
+    <MESSAGE value="Added 1.1P task with enhanced css" />
+    <option name="LAST_COMMIT_MESSAGE" value="Added 1.1P task with enhanced css" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <breakpoint enabled="true" type="DotNet_Exception_Breakpoints">
+          <properties exception="System.OperationCanceledException" breakIfHandledByOtherCode="false" displayValue="System.OperationCanceledException" />
+          <option name="timeStamp" value="1" />
+        </breakpoint>
+        <breakpoint enabled="true" type="DotNet_Exception_Breakpoints">
+          <properties exception="System.Threading.Tasks.TaskCanceledException" breakIfHandledByOtherCode="false" displayValue="System.Threading.Tasks.TaskCanceledException" />
+          <option name="timeStamp" value="2" />
+        </breakpoint>
+        <breakpoint enabled="true" type="DotNet_Exception_Breakpoints">
+          <properties exception="System.Threading.ThreadAbortException" breakIfHandledByOtherCode="false" displayValue="System.Threading.ThreadAbortException" />
+          <option name="timeStamp" value="3" />
+        </breakpoint>
+        <line-breakpoint enabled="true" type="javascript">
+          <url>file://$PROJECT_DIR$/1.1P/js/scripts.js</url>
+          <line>1</line>
+          <option name="timeStamp" value="4" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book Shelf | SIT725 3.2P</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="grey lighten-4">
+  <nav aria-label="Main navigation">
+    <div class="nav-wrapper green lighten-4">
+      <div class="container nav-wrapper book-nav">
+        <a href="./" class="brand-logo">
+          <img class="user-image-size" src="images/icon.png" alt="">
+          <span>Book Shelf</span>
+        </a>
+        <button type="button" class="btn waves-effect waves-light green darken-4 modal-trigger"
+                data-target="modal1">
+          Sign Up
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container section">
+    <section class="section" aria-labelledby="featured-books">
+      <div class="row" id="card-section"></div>
+    </section>
+
+    <div id="modal1" class="modal" aria-labelledby="form-heading">
+      <div class="modal-content">
+        <h2 id="form-heading" class="flow-text">Your details</h2>
+        <form>
+          <div class="row">
+            <div class="input-field col s12 m6">
+              <input id="first_name" type="text" autocomplete="given-name">
+              <label for="first_name">First name</label>
+            </div>
+            <div class="input-field col s12 m6">
+              <input id="last_name" type="text" autocomplete="family-name">
+              <label for="last_name">Last name</label>
+            </div>
+            <div class="input-field col s12">
+              <input id="email" type="email" class="validate" autocomplete="email">
+              <label for="email">Email</label>
+            </div>
+            <div class="input-field col s12">
+              <input id="password" type="password" autocomplete="new-password">
+              <label for="password">Password</label>
+            </div>
+          </div>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn-flat waves-effect modal-close">Close</button>
+        <button type="button" id="formSubmit" class="btn waves-effect waves-light green darken-4">
+          Submit
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+  <script src="js/scripts.js"></script>
+</body>
+</html>

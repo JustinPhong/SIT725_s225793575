@@ -1,0 +1,32 @@
+.navbar-size {
+    width: 95%;
+    margin: 0 auto;
+}
+.user-image-size {
+    height: 56px;
+    margin: 4px 0;
+}
+.main-body {
+    background-color: #0d5021;
+    color: white;
+    /* height: 100%; */
+}
+.materialboxed-image {
+    margin: 0 auto;
+    height: 400px;
+}
+.click-me-button {
+    background-color: #299c17;
+    margin-top: 50px;
+}
+.card-text {
+    color: #212121
+}
+
+nav {
+    background-color: #20e55b !important;
+}
+
+a{
+    color: #212121 !important;
+}
