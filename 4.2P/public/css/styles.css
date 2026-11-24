@@ -1,0 +1,50 @@
+.navbar-size {
+    width: 95%;
+    margin: 0 auto;
+}
+nav .book-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+
+nav .book-nav .brand-logo {
+    position: static;
+    transform: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    height: 100%;
+    line-height: normal;
+    white-space: nowrap;
+}
+.user-image-size {
+    height: 56px;
+    max-height: calc(100% - 8px);
+    width: auto;
+}
+.main-body {
+    background-color: #0d5021;
+    color: white;
+    /* height: 100%; */
+}
+.materialboxed-image {
+    margin: 0 auto;
+    height: 400px;
+}
+.click-me-button {
+    background-color: #299c17;
+    margin-top: 50px;
+}
+.card-text {
+    color: #212121
+}
+
+nav {
+    background-color: #20e55b !important;
+}
+
+a{
+    color: #212121 !important;
+}

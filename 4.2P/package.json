@@ -1,0 +1,32 @@
+{
+  "name": "sit725-2021-t2-prac3",
+  "version": "1.0.0",
+  "description": "sit 725 week 3 prac",
+  "keywords": [
+    "Nodejs",
+    "Express",
+    "Materialize",
+    "HTML",
+    "JS",
+    "CSS"
+  ],
+  "homepage": "https://github.com/ChoudharyNavit22/sit725-2021-t2-prac3#readme",
+  "bugs": {
+    "url": "https://github.com/ChoudharyNavit22/sit725-2021-t2-prac3/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ChoudharyNavit22/sit725-2021-t2-prac3.git"
+  },
+  "license": "MIT",
+  "author": "Navit Choudhary",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.22.3",
+    "mongoose": "^9.13.0"
+  }
+}
