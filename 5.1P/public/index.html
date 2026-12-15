@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Get all books</title>
+</head>
+
+<body>
+  <h1>Book Library</h1>
+  <div id="bookItemsDisplay"></div>
+
+  <script>
+    const btn = document.getElementById('fetchBooksBtn');
+    const out = document.getElementById('bookItemsDisplay');
+
+    function render(items) {
+      out.innerHTML = '';
+      if (!Array.isArray(items) || items.length === 0) {
+        out.textContent = 'No items';
+        return;
+      }
+      for (const it of items) {
+        const p = document.createElement('p');
+        p.textContent = `${it.title} - ${it.author || 'Unknown Author'}`;
+        out.appendChild(p);
+      }
+    }
+
+    async function loadBooks() {
+      out.textContent = 'Loading...';
+
+      try {
+        const res = await fetch('/api/book');
+        if (!res.ok) {
+          throw new Error(`HTTP ${res.status}`);
+        }
+
+        const body = await res.json();
+        render(body.data);
+      } catch (err) {
+        console.error(err);
+        out.textContent = 'Error fetching books.';
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', loadBooks);
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<link rel="stylesheet" href="css/styles.css">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Get all books</title>
+</head>
+
+<body>
+  <h1>Books Catalog developed by s225793575</h1>
+  <p>Click the button below to get all books from the server:</p>
+  <button id="fetchBooksBtn">Get Books</button>
+  <div style="margin-top: 4px;" id="booksDisplay"></div>
+  <div style="margin-top: 4px;" id="detailsDisplay"></div>
+
+  <script>
+    const btn = document.getElementById('fetchBooksBtn');
+    const out = document.getElementById('booksDisplay');
+    const txt = document.getElementById('booksDisplay');
+    const details = document.getElementById('detailsDisplay');
+    let latestDetailsRequest = 0;
+
+    function render(items) {
+      out.innerHTML = '';
+      if (!Array.isArray(items) || items.length === 0) {
+        out.textContent = 'No items';
+        return;
+      }
+      for (const it of items) {
+        const a = document.createElement('a');
+
+        const price =
+          typeof it.price === 'string'
+            ? it.price
+            : (it.price && it.price.$numberDecimal) || it.price || '';
+        a.textContent = `${it.title} ${price} ${it.currency || 'AUD'}`;
+        a.addEventListener('click', () => loadBookDetails(it.id));
+        out.appendChild(a);
+      }
+    }
+
+    async function loadBookDetails(id) {
+      const request = ++latestDetailsRequest;
+      details.textContent = 'Loading book details…';
+
+      try {
+        const res = await fetch(`/api/books/${encodeURIComponent(id)}`);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+
+        const { data: book } = await res.json();
+        if (request !== latestDetailsRequest) return;
+
+        const price = book.price?.$numberDecimal ?? book.price ?? '';
+        const lines = [
+          `Title: ${book.title}`,
+          `Author: ${book.author}`,
+          `Year: ${book.year}`,
+          `Genre: ${book.genre}`,
+          `Summary: ${book.summary}`,
+          `Price (${book.currency || 'AUD'}): ${price}`
+        ];
+
+        details.replaceChildren(...lines.map(line => {
+          const p = document.createElement('p');
+          p.textContent = line;
+          return p;
+        }));
+      } catch (err) {
+        if (request === latestDetailsRequest) {
+          details.textContent = 'Could not load book details.';
+        }
+        console.error(err);
+      }
+    }
+
+    btn.addEventListener('click', async () => {
+      out.textContent = 'Loading...';
+      try {
+        const res = await fetch('/api/books'); // correct endpoint
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const body = await res.json();        // { statusCode, data, message }
+        render(body.data);
+      } catch (err) {
+        console.error('Error fetching all books:', err);
+        out.textContent = 'Error fetching all books.';
+      }
+    });
+  </script>
+</body>
+
+</html>
